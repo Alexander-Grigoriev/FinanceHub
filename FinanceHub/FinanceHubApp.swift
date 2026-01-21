@@ -1,20 +1,23 @@
-//
-//  FinanceHubApp.swift
-//  FinanceHub
-//
-//  Created by Alexandr Grigoriev on 16.01.2026.
-//
-
 import SwiftUI
+import CorePersistence
+import TransactionsFeature
+import SharedDomain
 
 @main
 struct FinanceHubApp: App {
-    let persistenceController = PersistenceController.shared
+
+    private let stack = CoreDataStack(modelName: "FinanceModel", storeType: .persistent)
+    private let repo: any TransactionsRepository
+
+    init() {
+        repo = TransactionsFeatureBuilder.makeRepository(stack: stack)
+    }
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            NavigationStack {
+                TransactionsFeatureBuilder.makeScreen(repository: repo)
+            }
         }
     }
 }

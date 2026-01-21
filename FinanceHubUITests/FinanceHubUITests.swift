@@ -1,10 +1,3 @@
-//
-//  FinanceHubUITests.swift
-//  FinanceHubUITests
-//
-//  Created by Alexandr Grigoriev on 16.01.2026.
-//
-
 import XCTest
 
 final class FinanceHubUITests: XCTestCase {

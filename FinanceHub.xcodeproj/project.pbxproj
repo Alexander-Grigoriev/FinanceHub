@@ -11,11 +11,14 @@
 		5A5EF2242F1A778100E147DB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF2232F1A778100E147DB /* ContentView.swift */; };
 		5A5EF2262F1A778500E147DB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A5EF2252F1A778500E147DB /* Assets.xcassets */; };
 		5A5EF2292F1A778500E147DB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A5EF2282F1A778500E147DB /* Preview Assets.xcassets */; };
-		5A5EF22B2F1A778500E147DB /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF22A2F1A778500E147DB /* Persistence.swift */; };
 		5A5EF22E2F1A778500E147DB /* FinanceHub.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF22C2F1A778500E147DB /* FinanceHub.xcdatamodeld */; };
 		5A5EF2382F1A778600E147DB /* FinanceHubTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF2372F1A778600E147DB /* FinanceHubTests.swift */; };
 		5A5EF2422F1A778600E147DB /* FinanceHubUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF2412F1A778600E147DB /* FinanceHubUITests.swift */; };
 		5A5EF2442F1A778600E147DB /* FinanceHubUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5EF2432F1A778600E147DB /* FinanceHubUITestsLaunchTests.swift */; };
+		5A5EF2532F1A835700E147DB /* SharedDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 5A5EF2522F1A835700E147DB /* SharedDomain */; };
+		5A5EF2562F1A93E100E147DB /* CoreNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 5A5EF2552F1A93E100E147DB /* CoreNetworking */; };
+		5AE5A1EE2F1E3B0000ADBFA4 /* CorePersistence in Frameworks */ = {isa = PBXBuildFile; productRef = 5AE5A1ED2F1E3B0000ADBFA4 /* CorePersistence */; };
+		5AE5A1F12F20EA4F00ADBFA4 /* TransactionsFeature in Frameworks */ = {isa = PBXBuildFile; productRef = 5AE5A1F02F20EA4F00ADBFA4 /* TransactionsFeature */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -41,13 +44,16 @@
 		5A5EF2232F1A778100E147DB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		5A5EF2252F1A778500E147DB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5A5EF2282F1A778500E147DB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		5A5EF22A2F1A778500E147DB /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		5A5EF22D2F1A778500E147DB /* FinanceHub.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FinanceHub.xcdatamodel; sourceTree = "<group>"; };
 		5A5EF2332F1A778600E147DB /* FinanceHubTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceHubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5A5EF2372F1A778600E147DB /* FinanceHubTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceHubTests.swift; sourceTree = "<group>"; };
 		5A5EF23D2F1A778600E147DB /* FinanceHubUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FinanceHubUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5A5EF2412F1A778600E147DB /* FinanceHubUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceHubUITests.swift; sourceTree = "<group>"; };
 		5A5EF2432F1A778600E147DB /* FinanceHubUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinanceHubUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		5A5EF2502F1A78E500E147DB /* SharedDomain */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = SharedDomain; path = ../SharedDomain; sourceTree = "<group>"; };
+		5A5EF2542F1A935600E147DB /* CoreNetworking */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = CoreNetworking; path = ../CoreNetworking; sourceTree = "<group>"; };
+		5AE5A1EC2F1E397C00ADBFA4 /* CorePersistence */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = CorePersistence; path = ../CorePersistence; sourceTree = "<group>"; };
+		5AE5A1EF2F20E92600ADBFA4 /* TransactionsFeature */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = TransactionsFeature; path = ../TransactionsFeature; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,6 +61,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5AE5A1F12F20EA4F00ADBFA4 /* TransactionsFeature in Frameworks */,
+				5A5EF2532F1A835700E147DB /* SharedDomain in Frameworks */,
+				5A5EF2562F1A93E100E147DB /* CoreNetworking in Frameworks */,
+				5AE5A1EE2F1E3B0000ADBFA4 /* CorePersistence in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,10 +88,15 @@
 		5A5EF2152F1A778100E147DB = {
 			isa = PBXGroup;
 			children = (
+				5AE5A1EF2F20E92600ADBFA4 /* TransactionsFeature */,
+				5AE5A1EC2F1E397C00ADBFA4 /* CorePersistence */,
+				5A5EF2542F1A935600E147DB /* CoreNetworking */,
+				5A5EF2502F1A78E500E147DB /* SharedDomain */,
 				5A5EF2202F1A778100E147DB /* FinanceHub */,
 				5A5EF2362F1A778600E147DB /* FinanceHubTests */,
 				5A5EF2402F1A778600E147DB /* FinanceHubUITests */,
 				5A5EF21F2F1A778100E147DB /* Products */,
+				5A5EF2512F1A835700E147DB /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -101,7 +116,6 @@
 				5A5EF2212F1A778100E147DB /* FinanceHubApp.swift */,
 				5A5EF2232F1A778100E147DB /* ContentView.swift */,
 				5A5EF2252F1A778500E147DB /* Assets.xcassets */,
-				5A5EF22A2F1A778500E147DB /* Persistence.swift */,
 				5A5EF22C2F1A778500E147DB /* FinanceHub.xcdatamodeld */,
 				5A5EF2272F1A778500E147DB /* Preview Content */,
 			);
@@ -133,6 +147,13 @@
 			path = FinanceHubUITests;
 			sourceTree = "<group>";
 		};
+		5A5EF2512F1A835700E147DB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -149,6 +170,12 @@
 			dependencies = (
 			);
 			name = FinanceHub;
+			packageProductDependencies = (
+				5A5EF2522F1A835700E147DB /* SharedDomain */,
+				5A5EF2552F1A93E100E147DB /* CoreNetworking */,
+				5AE5A1ED2F1E3B0000ADBFA4 /* CorePersistence */,
+				5AE5A1F02F20EA4F00ADBFA4 /* TransactionsFeature */,
+			);
 			productName = FinanceHub;
 			productReference = 5A5EF21E2F1A778100E147DB /* FinanceHub.app */;
 			productType = "com.apple.product-type.application";
@@ -263,7 +290,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5A5EF22B2F1A778500E147DB /* Persistence.swift in Sources */,
 				5A5EF2242F1A778100E147DB /* ContentView.swift in Sources */,
 				5A5EF22E2F1A778500E147DB /* FinanceHub.xcdatamodeld in Sources */,
 				5A5EF2222F1A778100E147DB /* FinanceHubApp.swift in Sources */,
@@ -433,11 +459,13 @@
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -462,11 +490,13 @@
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -489,7 +519,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alexg.FinanceHubTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -509,7 +539,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alexg.FinanceHubTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -528,6 +558,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alexg.FinanceHubUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -546,6 +577,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = S286B3L4GX;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alexg.FinanceHubUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -596,6 +628,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5A5EF2522F1A835700E147DB /* SharedDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SharedDomain;
+		};
+		5A5EF2552F1A93E100E147DB /* CoreNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreNetworking;
+		};
+		5AE5A1ED2F1E3B0000ADBFA4 /* CorePersistence */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CorePersistence;
+		};
+		5AE5A1F02F20EA4F00ADBFA4 /* TransactionsFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TransactionsFeature;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCVersionGroup section */
 		5A5EF22C2F1A778500E147DB /* FinanceHub.xcdatamodeld */ = {

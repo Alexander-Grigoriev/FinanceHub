@@ -1,10 +1,3 @@
-//
-//  FinanceHubTests.swift
-//  FinanceHubTests
-//
-//  Created by Alexandr Grigoriev on 16.01.2026.
-//
-
 import XCTest
 @testable import FinanceHub
 
